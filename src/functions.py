@@ -45,3 +45,10 @@ def read_wp23_table(table_name):
 		df = pd.read_sql(query, conn)
 
 	return df
+
+#DOV function to categorize rankings based on threshold
+def dov_categorize(value, threshold):
+    if value < threshold:
+        return 0
+    else:
+        return 1
