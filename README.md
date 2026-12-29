@@ -1,4 +1,6 @@
-# Spring Hill Public Engagement Materials
+# Spring Hill Public Engagement Materials  
+
+Server location: G:\3-GitHub\Spring-Hill-Public-Engagement-Materials
 
 ## Overview
 
