@@ -1,1 +1,3 @@
-# Spring-Hill-Public-Engagement-Materials
+# Spring-Hill-Public-Engagement-Materials  
+
+Documentation here.
